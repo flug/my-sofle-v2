@@ -30,3 +30,8 @@
 // Activer uniquement les effets souhaités (gain d'espace firmware)
 #define ENABLE_RGB_MATRIX_SOLID_REACTIVE_SIMPLE  // Effet "goutte d'eau"
 #define ENABLE_RGB_MATRIX_SOLID_SPLASH           // Effet splash
+
+// Latence
+#define DEBOUNCE 5                 // ms, appliqué seulement au relâchement (voir DEBOUNCE_TYPE dans rules.mk)
+#define USB_POLLING_INTERVAL_MS 1  // Polling USB à 1000 Hz
+#define FORCE_NKRO                 // NKRO actif dès le démarrage
