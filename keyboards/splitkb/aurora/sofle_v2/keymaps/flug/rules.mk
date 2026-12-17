@@ -15,3 +15,10 @@ MOUSEKEY_ENABLE = yes  # Nécessaire pour KC_MS_WH_UP/DOWN (scroll souris encode
 
 # Code personnalisé : OLED, encodeurs, RGB, touches multimédia
 SRC += features.c
+
+# Anti-rebond « eager » à l'appui : la touche est envoyée dès le premier contact,
+# le délai d'anti-rebond n'est appliqué qu'au relâchement (par touche).
+DEBOUNCE_TYPE = asym_eager_defer_pk
+
+# N-key rollover : toutes les touches appuyées en même temps sont transmises (au lieu de 6 max)
+NKRO_ENABLE = yes
